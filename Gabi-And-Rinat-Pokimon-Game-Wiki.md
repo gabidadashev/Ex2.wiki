@@ -23,4 +23,19 @@ in the end of the game you see the result in console (and the graph you see in t
 
 ![console 2](https://github.com/gabidadashev/Ex2/blob/main/Pictue%20for%20wiki/cmd2.JPG?raw=true)
 
+# Game Graph Window
+
+# Agents Logic Algortimic
+
+## Add Agent
+
+## Find Metode
+
+## Check Free Pokinon for Agent.
+
+# Gabi and Rinat Score Table
+
+
+
+
 
