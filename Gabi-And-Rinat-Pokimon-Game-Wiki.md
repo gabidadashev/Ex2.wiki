@@ -1,33 +1,35 @@
-### Welcome to the Ex2 wiki ! , Wreiiten by Gabi and Rinat
+### Welcome to the Pokemon game! , this game includes several levels that you can play simply.
 
-# Stat Game Window
+# 'Game Start' window
 
-Open the jar file **"Ex2.jar"** this jar file need be in same folder with your **data folder** , and with **pokemon picture**.
+Open the jar file **"Ex2.jar"**, this file supposed to be in the same folder with your **data folder** and with **pokemon picture**.
 
 ![Start window](https://github.com/gabidadashev/Ex2/blob/main/Pictue%20for%20wiki/INRET.JPG?raw=true)
 
-In this stat-manu you have two write parametes:
+In Start-Menu, you have to fill the next fields:
 
-1. ID - can be only with 9 numbers 
-2. level - can be onlu number in interval [0,23]
+1. ID - the user should insert 9 numbers between 0-9; for example : 342568123.
+2. level - the user should insert a number between [0,23] for example: 8.
 
-**if you dont wrire right the paremters the play bottun is blocked! only right ID , level can unlock play bottun.**
 
-# Stat Game from Console
+**If the ID or the level are empty, the 'play's button' won't open for game start. 
+In addition,beside inserting only numbers,a proper range of numbers is obligatory. 
 
-You can start the game from your console! , Downlode the jar file **"Ex2.jar"** (this jar file need be in same folder with your **data folder** , and with **pokemon picture**) ' after this you can run in cmd from the folder the comment "Java -jar Ex2.jar ID Level" and prees enter.
+**If you dont write  the paremters correctly the 'play's button' would be blocked! **
+
+# 'Game start' from Console
+
+You can start the game from your cmd! , Download the jar file **"Ex2.jar"** (this jar file need to be in the same folder with your **data folder** and with **pokemon picture**).
+After this, run it in the cmd from the folder named "Java -jar Ex2.jar ID Level" and prees enter.
 
 ![console example](https://github.com/gabidadashev/Ex2/blob/main/Pictue%20for%20wiki/cmd1.JPG?raw=true)
 
-in the end of the game you see the result in console (and the graph you see in ther prosess) 
+In the end of the game you will see the results in the console. 
 
 ![console 2](https://github.com/gabidadashev/Ex2/blob/main/Pictue%20for%20wiki/cmd2.JPG?raw=true)
 
 # Game Graph Window
-
-In the game window you can see the Agent speed , value and you can see all pokimon stats.
-
-the game window show the tine left to end the game!
+During the running of the game you should see the agent's speed , the score of each agent and the time left to end the game. 
 
 ![graf](https://github.com/gabidadashev/Ex2/blob/main/Pictue%20for%20wiki/GAME.JPG?raw=true)
 
@@ -35,30 +37,27 @@ the game window show the tine left to end the game!
 
 ## Add Agent
 
-In the Fiest Second of the game call the founction "Max value". this founction make for all nodes in graph the sum of pokemon value
-in the edge around thie node. the founction return Huashmap of <agent,node to start for the egent>.
-the node we picked be the nodes with max sum of pokimon value in the edges aroun this node.
+In the first Second of the game the system calls to "Max value" founction. This founction calculates the values of each node that has pokemon vicinity.
+finally it returns Huashmap of <agent,start node for the egent>.
+The node we choosed have to be the node with the maximum values of pokimons.
 
 
-## Find Metode
+## Find function
 
-the find Metode make for each agent move thr canculatiom of " who the pokimon that i wont to go to him"
+The find function calculate the profitability for each agent to relevant pokemon, after that, the function sends each of them to the relevant node(the position of the pokemons). 
 
-the pokimon  viability  = (pokimon value)/(distance^2)
+the pokemon's profitability= (pokemon's value)/(distance^2)
 
-the diatance cheked in Dikstra Algoritmic.
+the diatance was calculated by Dijkstra Algorithm.
 
-the agent go to the pokimon withe the max viability  !
+the agent go to the pokimon withe the maximum profitability !
 
 ## Check Free Pokinon for Agent.
 
-if Agent wont to go to pokimon is "Locked" the pokimon that the ather agents not go to this pokimon
+if two agents will walk to the same node. for one of then the pokemon will "locked"
 
 # Gabi and Rinat Score Table
 
 ![table](https://github.com/gabidadashev/Ex2/blob/main/Pictue%20for%20wiki/table.JPG?raw=true)
 
 # Enjoy the game!
-
-
-
