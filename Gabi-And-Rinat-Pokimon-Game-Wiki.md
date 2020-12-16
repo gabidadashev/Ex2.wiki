@@ -56,31 +56,7 @@ if Agent wont to go to pokimon is "Locked" the pokimon that the ather agents not
 
 # Gabi and Rinat Score Table
 
-geade	moves	Lavel
-147	275	0
-526	548	1
-269	273	2
-785	547	3
-253	274	4
-704	545	5
-79	275	6
-315	541	7
-152	279	8
-551	557	9
-159	276	10
-1035	556	11
-66	280	12
-310	555	13
-119	275	14
-321	553	15
-106	278	16
-588	549	17
-40	277	18
-300	556	19
-104	277	20
-173	550	21
-181	276	22
-514	548 	23
+![table](https://github.com/gabidadashev/Ex2/blob/main/Pictue%20for%20wiki/table.JPG?raw=true)
 
 # Enjoy the game!
 
